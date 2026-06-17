@@ -1,4 +1,4 @@
-# cavOS Internal Documents
+# swayfelOS Docker Usage
 
 - Build enviroment:
     - Compile the docker enviroment: ``docker build docker -t os-dev``
@@ -11,7 +11,7 @@
     - Build the kernel + utilities: ``make build``
 
 - Test the OS out with a QEMU emulator
-    - 1. Test it out: ``qemu-system-x86_64 -cdrom cavOS.iso -m 512M``
+    - 1. Test it out: ``qemu-system-x86_64 -cdrom swayfelOS.iso -m 512M``
 
 - Clean the temporary compiled binaries
     - Use ``make clear``

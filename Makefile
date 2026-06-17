@@ -50,7 +50,7 @@ obj/shell.o:src/shell.c
 	$(COMPILER) $(CFLAGS) src/shell.c -o obj/shell.o
 
 build:all 
-	grub-mkrescue -o cavOS.iso tmp/
+	grub-mkrescue -o swayfelOS.iso tmp/
 	
 clear:
 	rm -f obj/*.o
